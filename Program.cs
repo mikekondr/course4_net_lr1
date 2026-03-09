@@ -31,7 +31,8 @@ namespace LR1
             await SimulateWorkAsync("Завдання В");
 
             stopwatch.Stop();
-            Console.WriteLine($"Час виконання асинхронно/послідовних методів: {stopwatch.ElapsedMilliseconds} мс\n");
+            Console.WriteLine($"Час виконання асинхронно/послідовних методів: " +
+                $"{stopwatch.ElapsedMilliseconds} мс\n");
         }
 
         static async Task Async()
@@ -46,7 +47,8 @@ namespace LR1
             await Task.WhenAll(task1, task2, task3);
 
             stopwatch.Stop();
-            Console.WriteLine($"Час виконання асинхронно/паралельних методів: {stopwatch.ElapsedMilliseconds} мс\n");
+            Console.WriteLine($"Час виконання асинхронно/паралельних методів: " +
+                $"{stopwatch.ElapsedMilliseconds} мс\n");
         }
 
         static async Task SimulateWorkAsync(string taskName)
